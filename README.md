@@ -8,12 +8,12 @@
 </p>
 
 ## 📝 A Propos 
-J'ai 17 ans et je suis passionné par l'informatique et le code depuis le début de mon adolescence. Je fais des minis projets pour agrandir mes connaissances et ma maitrise.
+J'ai 17 ans et je suis passionné par l'informatique et le code depuis le début de mon adolescence. Je fais des minis projets pour agrandir mes connaissances et ma maîtrise.
 
 ## 🗂️ Mes Projets 
 
 ### ⏳ Siheom
-Une application de quiz, ou l'on peut répondre, créer et partager des quiz. L'application permet de suivre sa progression avec un système de chaine mais aussi de statistique.
+Une application de quiz, ou l'on peut répondre, créer et partager des quiz. L'application permet de suivre sa progression avec un système de streak mais aussi de statistique.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&logoSize=auto) 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&logoSize=auto) 
@@ -49,8 +49,8 @@ Prochain apprentissage :
 | ---- | ---- | 
 | **2026 - auj** | Développement en autodidacte : [Mini-projets](https://github.com/florian-dct/README#%EF%B8%8F-mes-projets)
 | **Juin 2025** | **Stage** dans l'école [Epitech](epitech.eu)|
-| **Dec 2023** | **Stage d'observation** dans l'association [Capso](capso.eu)|
 | **2024 - 2027** | **Bac Général** spécialités Mathématiques et NSI|
+| **Dec 2023** | **Stage d'observation** dans l'association [Capso](capso.eu)|
 
 ## 📊 Activité
 <p align="center"> 
